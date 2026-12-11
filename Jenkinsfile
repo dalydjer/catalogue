@@ -16,7 +16,7 @@ pipeline {
 
     environment {
         // A ADAPTER : votre identifiant Docker Hub
-        DOCKERHUB_USER = 'votre-login-dockerhub'
+        DOCKERHUB_USER = 'dalydjer'
         REGISTRY       = 'docker.io'
         IMAGE          = "${REGISTRY}/${DOCKERHUB_USER}/catalogue"
         IMAGE_TAG      = "${BUILD_NUMBER}"
